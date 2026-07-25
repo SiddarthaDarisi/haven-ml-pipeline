@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #f2efe7;
+  color: #23312e;
+}
+
+:focus-visible {
+  outline: 2px solid #23312e;
+  outline-offset: 2px;
+}
+
+/* reveal-on-scroll (classes applied by Fx.tsx; no-JS stays visible) */
+section.fx-hidden {
+  opacity: 0;
+  transform: translateY(24px);
+}
+section.fx-in {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
