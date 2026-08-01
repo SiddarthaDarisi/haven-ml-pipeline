@@ -26,7 +26,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: 'Anatomy of a Listening Machine — Building Haven',
   description:
-    'An end-to-end machine-learning build log: fine-tuning Llama 3.1 8B with QLoRA and training an emotion classifier to create a local AI therapy companion on an 8GB GPU.',
+    'An end-to-end machine-learning build log: fine-tuning Llama 3.2 3B with QLoRA (with a 3.1 8B run alongside) and training an emotion classifier to create a local AI therapy companion on an 8 GB GPU.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

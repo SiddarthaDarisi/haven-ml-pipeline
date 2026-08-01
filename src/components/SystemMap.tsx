@@ -85,7 +85,7 @@ export default function SystemMap() {
             {/* ===== band 3: trained artifacts ===== */}
             <Band y={366} label="3 · trained artifacts" />
             <Box x={30} y={380} w={168} h={62} stroke="#3C63C4" title="QLoRA adapters"
-              lines={['Llama 3B (+8B queued)', 'r=16 · ~0.75% params']} />
+              lines={['Llama 3.2 3B (+3.1 8B)', 'r=16 · ~0.75% of 3B params']} />
             <Box x={222} y={380} w={150} h={62} stroke="#A33A8E" title="Emotion classifier"
               lines={['micro-F1 0.563', 'macro-F1 0.433']} />
             <Box x={396} y={380} w={168} h={62} stroke="#177A53" title="Vector store"
